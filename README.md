@@ -105,5 +105,5 @@ HarborLink/
 
 ## 👤 Author
 **Ravada Khageswararao**  
-* Frontend & Mobile Developer  
+* Full-Stack Developer & Mobile Engineer  
 * GitHub: [@khageswararao-ship-it](https://github.com/khageswararao-ship-it)

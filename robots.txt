@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://harbour-link-one.vercel.app/sitemap.xml
